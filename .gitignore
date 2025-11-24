@@ -1,0 +1,6 @@
+# Ignoraremos venv y una carpeta training (Dejare el detalle de donde descarge los datos de entrenamiento)
+/venv
+/training
+
+# cache
+__pycache__.py
